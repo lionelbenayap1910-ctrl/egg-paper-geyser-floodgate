@@ -48,7 +48,7 @@ playerlist-objective:
   disable-condition: '%world%=disabledworld'
 
 belowname-objective:
-  enabled: false
+  enabled: true
   value: "%health%"
   fancy-value: "&c%health%"
   fancy-value-default: "NPC"
@@ -60,7 +60,7 @@ prevent-spectator-effect:
   enabled: false
 
 bossbar:
-  enabled: true
+  enabled: false
   toggle-command: /bossbar
   remember-toggle-choice: false
   hidden-by-default: false
@@ -72,7 +72,7 @@ bossbar:
       text: "&b&lServerSetup.web.id &7| &fJasa Setup Minecraft Server"
 
 scoreboard:
-  enabled: true
+  enabled: false
   toggle-command: /sb
   remember-toggle-choice: false
   hidden-by-default: false
